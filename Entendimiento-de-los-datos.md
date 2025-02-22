@@ -49,6 +49,23 @@ Se observa con ayuda del wordcloud que las palabras mas frecuentes en el dataset
 ## **Palabras más comúnes para los Descripciones:**
 ![image](https://github.com/user-attachments/assets/f777df05-9143-4ae7-a39a-533bb37b4998)
 
+## **Frecuencias de las variables categóricas**
+
+Categoría | Count | Frecuencia %
+-- | -- | --
+|1|33158|58.1%|
+|0|23905 | 41.9%|
+
+
+
+<!--EndFragment-->
+</body>
+</html>|||
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 ## Preprocesamiento de los datos
