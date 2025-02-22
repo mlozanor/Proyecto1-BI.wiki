@@ -38,4 +38,17 @@ Se evaluaron cuatro dimensiones clave para garantizar la calidad de los datos:
 
 Se aprovecha el paquete ydata-profiling [Reporte](https://github.com/mlozanor/Proyecto1-BI/blob/main/Etapa%201/Modelo%20a/fake_news_profile_report.html) para hacer un perfilamiento detallado del dataset. A partir de este reporte se destacan las siguientes conclusiones:
 
+Variables: 5
+Observaciones: 57063
+
+Se observa con ayuda del wordcloud que las palabras mas frecuentes en el dataset son stopwords que podrían ser eliminadas en el paso de procesamiento de datos.
+
+## **Palabras más comúnes para los titulos:**
+![image](https://github.com/user-attachments/assets/6c2c304a-24c2-440c-8505-b332b385f402)
+
+## **Palabras más comúnes para los Descripciones:**
+![image](https://github.com/user-attachments/assets/f777df05-9143-4ae7-a39a-533bb37b4998)
+
+
+
 ## Preprocesamiento de los datos
