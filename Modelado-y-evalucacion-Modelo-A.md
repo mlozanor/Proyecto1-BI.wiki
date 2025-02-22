@@ -25,10 +25,11 @@ El modelo alcanzó una precisión del **72.35%**, mostrando un desempeño equili
 
 # Evaluacion de Random Forest
 Random Forest Accuracy: 0.7749028611797951
+| Clase | Precision | Recall | F1-Score | Soporte |
+|-------|-----------|--------|----------|---------|
+| **0** | 0.76    | 0.68   | 0.72    | 4844    |
+| **1** | 0.78      | 0.84  | 0.81    | 6480    |
+| **Accuracy** | - | - | **0.77** | 11324 |
+| **Macro Avg** | 0.77 | 0.76 | 0.77 | 11324 |
+| **Weighted Avg** | 0.77| 0.77 | 0.77| 11324 |
 
-| Metric      | Class 0 | Class 1 | Accuracy | Macro Avg | Weighted Avg |
-|------------|---------|---------|----------|-----------|--------------|
-| Precision  | 0.76    | 0.78    | 0.77     | 0.77      | 0.77         |
-| Recall     | 0.68    | 0.84    |          | 0.76      | 0.77         |
-| F1-Score   | 0.72    | 0.81    |          | 0.77      | 0.77         |
-| Support    | 4844    | 6480    | 11324    | 11324     | 11324        |
