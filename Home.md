@@ -21,4 +21,4 @@ Welcome to the Proyecto1-BI wiki!
 - Video
 - [Documentacion del negocio](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Negocio)
 - [Entendimiento de los datos](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Entendimiento-de-los-datos)
-- [Modelado y Evaluación Modelo A] (https://github.com/mlozanor/Proyecto1-BI/wiki/Modelado-y-evalucacion-Modelo-A)
+- [Modelado y Evaluación Modelo A, B, C] (https://github.com/mlozanor/Proyecto1-BI/wiki/Modelado-y-evalucacion-Modelo-A)
