@@ -1,6 +1,7 @@
 # Proceso de entendimiento de los datos para el todos los modelos
 - [Modelo A (Mariana Lozano)](https://github.com/mlozanor/Proyecto1-BI/blob/main/Etapa%201/Modelo%20a/Modelo%20A.ipynb)
-
+- [Modelo B (Catalina Alvarez)] ()
+- [Modelo C (Isabella Lozano)] ()
 ## Enfoque analítico
 
 Dimensión | Valor
