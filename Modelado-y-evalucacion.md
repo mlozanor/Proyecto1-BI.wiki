@@ -1,8 +1,8 @@
 
 # Modelado y Evaluación
-## Modelos A - Autor: Mariana Lozano
+# Modelos A - Autor: Mariana Lozano
 
-# Decision Tree
+## Decision Tree
 
 ### Evaluación del Modelo
 
