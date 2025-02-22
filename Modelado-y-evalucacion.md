@@ -66,3 +66,5 @@ matriz de confusion:
 ### **Label 0**
 ![image](https://github.com/user-attachments/assets/2d5aa51a-7dfd-4537-9ad6-188b1dc2b224)
 
+# Modelos B - Autor: Catalina Alvarez
+# Modelos C - Autor: Isabella Lozano
