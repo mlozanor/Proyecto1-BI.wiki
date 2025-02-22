@@ -23,6 +23,30 @@ El modelo alcanzó una precisión del **72.35%**, mostrando un desempeño equili
 
 ## Random Forest
 
+El modelo Random Forest fue entrenado para clasificar noticias como verdaderas o falsas. Algunas métricas clave que se evaluaron fueron:
+
+Precisión (Accuracy): Indica cuántas predicciones fueron correctas en general.
+Matriz de Confusión: Muestra los verdaderos positivos, verdaderos negativos, falsos positivos y falsos negativos.
+Reporte de Clasificación: Incluye precisión, recall y F1-score para cada clase.
+Resultados esperados de las métricas
+El código muestra que el modelo fue evaluado con accuracy_score() y classification_report(). De estos datos podemos analizar:
+
+F1-score: Es clave porque mide un balance entre precisión y recall.
+Recall: Nos dirá si el modelo está detectando correctamente las noticias falsas.
+Precisión: Indica si las noticias marcadas como falsas realmente lo son.
+Si los valores del F1-score son altos (cercanos a 1.0), significa que el modelo tiene un buen desempeño en la clasificación. Si son bajos (cercanos a 0.5 o menos), significa que se debe mejorar.
+## TF-IDF
+El modelo utiliza TF-IDF (Term Frequency - Inverse Document Frequency) para identificar qué palabras son más relevantes para la clasificación de noticias falsas.
+
+Palabras clave más relevantes
+El código extrae las palabras con mayor peso en la clasificación. Estas palabras pueden incluir términos relacionados con desinformación o con patrones de redacción característicos de noticias falsas.
+
+Al analizar estas palabras, podemos determinar:
+
+Qué términos son los más asociados con noticias falsas.
+Si hay palabras engañosas que deben ser revisadas.
+Cómo mejorar el modelo eliminando palabras irrelevantes.
+
 # Evaluacion de Random Forest
 Random Forest Accuracy: 0.7749028611797951
 | Clase | Precision | Recall | F1-Score | Soporte |
