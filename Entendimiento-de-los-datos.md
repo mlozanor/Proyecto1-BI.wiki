@@ -57,15 +57,30 @@ Categoría | Count | Frecuencia %
 |0|23905 | 41.9%|
 
 
-
-<!--EndFragment-->
-</body>
-</html>|||
-
-
-<!--EndFragment-->
-</body>
-</html>
-
-
 ## Preprocesamiento de los datos
+
+Se aplicaron varias transformaciones a los datos textuales para mejorar la calidad del modelo de clasificación.
+
+**1. Eliminación de Caracteres Especiales**
+
+> - Se removieron signos de puntuación y caracteres no alfanuméricos.
+
+**2. Conversión a Minúsculas**
+
+> - Se transformó todo el texto a minúsculas para evitar problemas de diferenciación entre palabras similares.
+
+**3. Eliminación de Stopwords**
+
+> - Se eliminaron palabras irrelevantes (stopwords) para reducir el ruido en el modelo.
+
+**4. Tokenización**
+
+> - Se descompusieron los textos en palabras individuales para facilitar el análisis y procesamiento.
+
+**5. Lematización y Stemming**
+
+> - Se aplicó lematización para convertir las palabras a su forma base y mejorar la representación semántica.
+
+**6. Corrección de Codificación**
+
+- Se aplicó una función para corregir errores de codificación en caracteres con tilde y ñ.
