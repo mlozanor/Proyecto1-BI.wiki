@@ -16,3 +16,5 @@ Welcome to the Proyecto1-BI wiki!
 
 ## Outputs de todos los modelos 
 - [Outputs modelos A, B y V](https://github.com/mlozanor/Proyecto1-BI/tree/main/Etapa%201/Outputs%20de%20los%20modelo)
+
+## Documentacion 
