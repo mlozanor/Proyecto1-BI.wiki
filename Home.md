@@ -20,4 +20,4 @@ Welcome to the Proyecto1-BI wiki!
 ## Documentacion 
 - Video
 - [Documentacion del negocio](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Negocio)
-- [Documentacion modelo A](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Modelo-A)
+- [Entendimiento de los datos](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Entendimiento-de-los-datos)
