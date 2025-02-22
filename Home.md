@@ -1,0 +1,15 @@
+Welcome to the Proyecto1-BI wiki!
+
+
+# Integrantes
+1. Mariana Lozano Roncancio 202122878 (Líder de proyecto)
+2. Isabella Lozano Roncancio 202221012 (Líder de datos)
+3. Catalina Alvarez Latorre 202220307 (Líder de analítica)
+
+# Índice
+
+## Notebooks 
+
+- [Modelo A (Mariana Lozano)](https://github.com/Danielfts/BI_PROY1_2402/blob/main/Proyecto%201/Etapa%201/Modelo_A/modelo_a.ipynb)
+- [Modelo B (Catalina Alvarez)] ()
+- [Modelo C (Isabella Lozano)] ()
