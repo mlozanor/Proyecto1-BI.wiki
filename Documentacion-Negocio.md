@@ -8,4 +8,4 @@
 | **Enfoque analítico. Descripción de la categoría de análisis, tipo y tarea de aprendizaje e incluya las técnicas y algoritmos que propone utilizar.** | - **Categoría de análisis:** Predictivo.  **Tipo de aprendizaje:** Supervisado (clasificación de noticias en verdaderas o falsas).  
 **Técnicas y algoritmos:**  **Procesamiento de Lenguaje Natural (NLP)**: Tokenización, lematización y eliminación de stopwords. - **TF-IDF** para la extracción de características relevantes.  - **Modelos de Machine Learning**: Random Forest y Decision Tree para la clasificación de noticias falsas.   **Evaluación mediante métricas**: Precisión, recall, F1-score y matriz de confusión para medir el desempeño del modelo.  |
 
-E
+
