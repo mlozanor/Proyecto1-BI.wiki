@@ -13,3 +13,8 @@ Welcome to the Proyecto1-BI wiki!
 - [Modelo A (Mariana Lozano)](https://github.com/Danielfts/BI_PROY1_2402/blob/main/Proyecto%201/Etapa%201/Modelo_A/modelo_a.ipynb)
 - [Modelo B (Catalina Alvarez)] ()
 - [Modelo C (Isabella Lozano)] ()
+
+## Outputs
+- [Modelo A (Mariana Lozano)](https://github.com/Danielfts/BI_PROY1_2402/blob/main/Proyecto%201/Etapa%201/Modelo_A/modelo_a.ipynb)
+- [Modelo B (Catalina Alvarez)] ()
+- [Modelo C (Isabella Lozano)] ()
