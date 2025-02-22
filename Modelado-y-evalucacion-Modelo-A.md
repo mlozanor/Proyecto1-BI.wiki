@@ -33,3 +33,12 @@ Random Forest Accuracy: 0.7749028611797951
 | **Macro Avg** | 0.77 | 0.76 | 0.77 | 11324 |
 | **Weighted Avg** | 0.77| 0.77 | 0.77| 11324 |
 
+matriz de confusion:
+
+label 1
+![image](https://github.com/user-attachments/assets/1f1c4b63-a5a7-41ae-b444-d47b92599962)
+
+
+label 0
+![image](https://github.com/user-attachments/assets/2d5aa51a-7dfd-4537-9ad6-188b1dc2b224)
+
