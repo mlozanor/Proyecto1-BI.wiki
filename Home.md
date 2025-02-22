@@ -19,4 +19,4 @@ Welcome to the Proyecto1-BI wiki!
 
 ## Documentacion 
 - Video
-- [Documentacion modelo A](https://github.com/mlozanor/Proyecto1-BI/wiki/Home/documentacion/modeloa)
+- [Documentacion modelo A](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Modelo-A)
