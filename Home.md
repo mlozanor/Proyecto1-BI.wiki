@@ -35,7 +35,7 @@ Chat GPT:
 
 ## Isabella Lozano
 * Rol:
-* Tarea Relizada:
+* Tarea Relizada:Preparacion de datos para los distintos modelos
 * Horas Dedicadas:
 * Algoritmo Trabajado:
 * Retos Enfrentados:
