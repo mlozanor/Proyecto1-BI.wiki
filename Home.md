@@ -34,13 +34,13 @@ Formas de Solucionar Retos:
 Chat GPT:
 
 ## Isabella Lozano
-Rol:
-Tarea Relizada:
-Horas Dedicadas:
-Algoritmo Trabajado:
-Retos Enfrentados:
-Formas de Solucionar Retos:
-Chat GPT:
+* Rol:
+* Tarea Relizada:
+* Horas Dedicadas:
+* Algoritmo Trabajado:
+* Retos Enfrentados:
+* Formas de Solucionar Retos:
+* Chat GPT:
 
 ## Catalina Alvarez
 Rol:
