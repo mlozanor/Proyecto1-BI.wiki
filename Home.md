@@ -19,6 +19,8 @@ Welcome to the Proyecto1-BI wiki!
 
 ## Documentacion 
 - [Video](https://youtu.be/KL0yuLHe6LI)
+- [Etapa 1 Presentation.pdf](https://github.com/user-attachments/files/18926739/Green.and.Orange.Vibrant.Animated.AI.and.Machine.Learning.Presentation.pdf)
+
 - [Documentacion del negocio](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Negocio)
 - [Entendimiento de los datos](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Entendimiento-de-los-datos)
 - [Modelado y Evaluación Modelo A, B, C](https://github.com/mlozanor/Proyecto1-BI/wiki/Modelado-y-evalucacion-Modelo-A)
