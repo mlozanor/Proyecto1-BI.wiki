@@ -22,3 +22,31 @@ Welcome to the Proyecto1-BI wiki!
 - [Documentacion del negocio](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Negocio)
 - [Entendimiento de los datos](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Entendimiento-de-los-datos)
 - [Modelado y Evaluación Modelo A, B, C](https://github.com/mlozanor/Proyecto1-BI/wiki/Modelado-y-evalucacion-Modelo-A)
+
+# Trabajo en equipo
+## Mariana Lozano
+Rol:
+Tarea Relizada:
+Horas Dedicadas:
+Algoritmo Trabajado:
+Retos Enfrentados:
+Formas de Solucionar Retos:
+Chat GPT:
+
+## Isabella Lozano
+Rol:
+Tarea Relizada:
+Horas Dedicadas:
+Algoritmo Trabajado:
+Retos Enfrentados:
+Formas de Solucionar Retos:
+Chat GPT:
+
+## Catalina Alvarez
+Rol:
+Tarea Relizada:
+Horas Dedicadas:
+Algoritmo Trabajado:
+Retos Enfrentados:
+Formas de Solucionar Retos:
+Chat GPT:
