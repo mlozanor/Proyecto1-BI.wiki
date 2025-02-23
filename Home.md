@@ -10,7 +10,7 @@ Welcome to the Proyecto1-BI wiki!
 
 ## Notebooks 
 
-- [Modelo A (Mariana Lozano)](https://github.com/Danielfts/BI_PROY1_2402/blob/main/Proyecto%201/Etapa%201/Modelo_A/modelo_a.ipynb)
+- [Modelo A (Mariana Lozano)](https://github.com/mlozanor/Proyecto1-BI/blob/main/Etapa%201/Modelo%20a/Modelo%20A.ipynb)
 - [Modelo B (Catalina Alvarez)] ()
 - [Modelo C (Isabella Lozano)] ()
 
