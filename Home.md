@@ -37,7 +37,7 @@ Welcome to the Proyecto1-BI wiki!
 ## Isabella Lozano
 * Rol: Lider de datos
 * Tarea Relizada: Preparacion de datos para los distintos modelos
-* Horas Dedicadas: 15 Horas
+* Horas Dedicadas: 18 Horas
 * Algoritmo Trabajado: KNN
 * Retos Enfrentados: La ejecucion del modelo tomaba demasiado tiempo, lo que no me permitia continuar con el desarrollo del proyecto
 * Formas de Solucionar Retos: Perfeccionar el codigo que se demoraba una alta cantidad de tiempo para no tener que hacer cambios y volverlo a ejecutar
