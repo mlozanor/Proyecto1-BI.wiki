@@ -25,13 +25,13 @@ Welcome to the Proyecto1-BI wiki!
 
 # Trabajo en equipo
 ## Mariana Lozano
-Rol:
-Tarea Relizada:
-Horas Dedicadas:
-Algoritmo Trabajado:
-Retos Enfrentados:
-Formas de Solucionar Retos:
-Chat GPT:
+* Rol:
+* Tarea Relizada:
+* Horas Dedicadas:
+* Algoritmo Trabajado:
+* Retos Enfrentados:
+* Formas de Solucionar Retos:
+* Chat GPT:
 
 ## Isabella Lozano
 * Rol:
