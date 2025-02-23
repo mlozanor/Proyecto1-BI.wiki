@@ -46,7 +46,7 @@ Welcome to the Proyecto1-BI wiki!
 * Rol: Lider de analitica 
 * Tarea Relizada: Preparacion datos, presentacion, video individual de analisis y algoritmo Naive bayes 
 * Horas Dedicadas: 15 - 16 horas
-*A lgoritmo Trabajado: Naive Bayes 
+* Algoritmo Trabajado: Naive Bayes 
 * Retos Enfrentados: En la ejecucion de los StopWords presente muchos errores y en la forma en que entraban los fonts, lo que retraso mi proceso un poco. 
 * Formas de Solucionar Retos: Tuve ayuda y colaboracion de las integrantes de mi grupo, y envie los errores a inteligencias artificiales y asi encontrar con facilidad los errores y como solucionarlos. 
 * Chat GPT: Si, para resolver errores que no entendia de donde provenian o como solucionarlos. 
