@@ -56,7 +56,7 @@ Welcome to the Proyecto1-BI wiki!
 Distribucion de puntos
 
 |Estudiante|Puntos|
-|--|--|--|
+|--|--|
 |Mariana Lozano|33|
 |Catalina alvarez|33|
 |Isabella Lozano|33|
