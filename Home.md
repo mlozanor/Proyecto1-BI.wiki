@@ -43,10 +43,10 @@ Welcome to the Proyecto1-BI wiki!
 * Chat GPT: Comprension de errores de python, habian errores que no entendia lo que significaban y con ayuda de esta IA encontraba las fallas que no permitian que mi notebook se ejecutara
 
 ## Catalina Alvarez
-*Rol: Lider de analitica 
-*Tarea Relizada: Preparacion datos, presentacion, video individual de analisis y algoritmo Naive bayes 
-*Horas Dedicadas: 15 - 16 horas
-*Algoritmo Trabajado: Naive Bayes 
-*Retos Enfrentados: En la ejecucion de los StopWords presente muchos errores y en la forma en que entraban los fonts, lo que retraso mi proceso un poco. 
-*Formas de Solucionar Retos: Tuve ayuda y colaboracion de las integrantes de mi grupo, y envie los errores a inteligencias artificiales y asi encontrar con facilidad los errores y como solucionarlos. 
-*Chat GPT: Si, para resolver errores que no entendia de donde provenian o como solucionarlos. 
+* Rol: Lider de analitica 
+* Tarea Relizada: Preparacion datos, presentacion, video individual de analisis y algoritmo Naive bayes 
+* Horas Dedicadas: 15 - 16 horas
+*A lgoritmo Trabajado: Naive Bayes 
+* Retos Enfrentados: En la ejecucion de los StopWords presente muchos errores y en la forma en que entraban los fonts, lo que retraso mi proceso un poco. 
+* Formas de Solucionar Retos: Tuve ayuda y colaboracion de las integrantes de mi grupo, y envie los errores a inteligencias artificiales y asi encontrar con facilidad los errores y como solucionarlos. 
+* Chat GPT: Si, para resolver errores que no entendia de donde provenian o como solucionarlos. 
