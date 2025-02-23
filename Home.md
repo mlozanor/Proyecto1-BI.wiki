@@ -34,7 +34,7 @@ Welcome to the Proyecto1-BI wiki!
 * Chat GPT:
 
 ## Isabella Lozano
-* Rol:
+* Rol: Lider de datos
 * Tarea Relizada: Preparacion de datos para los distintos modelos
 * Horas Dedicadas: 15 Horas
 * Algoritmo Trabajado: KNN
