@@ -18,7 +18,7 @@ Welcome to the Proyecto1-BI wiki!
 - [Outputs modelos A, B y V](https://github.com/mlozanor/Proyecto1-BI/tree/main/Etapa%201/Outputs%20de%20los%20modelo)
 
 ## Documentacion 
-- Video
+- [Video](https://youtu.be/KL0yuLHe6LI)
 - [Documentacion del negocio](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Negocio)
 - [Entendimiento de los datos](https://github.com/mlozanor/Proyecto1-BI/wiki/Documentacion-Entendimiento-de-los-datos)
 - [Modelado y Evaluación Modelo A, B, C](https://github.com/mlozanor/Proyecto1-BI/wiki/Modelado-y-evalucacion-Modelo-A)
