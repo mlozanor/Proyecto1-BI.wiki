@@ -51,3 +51,13 @@ Welcome to the Proyecto1-BI wiki!
 * Retos Enfrentados: En la ejecucion de los StopWords presente muchos errores y en la forma en que entraban los fonts, lo que retraso mi proceso un poco. 
 * Formas de Solucionar Retos: Tuve ayuda y colaboracion de las integrantes de mi grupo, y envie los errores a inteligencias artificiales y asi encontrar con facilidad los errores y como solucionarlos. 
 * Chat GPT: Si, para resolver errores que no entendia de donde provenian o como solucionarlos. 
+
+
+Distribucion de puntos
+
+|Estudiante|Puntos|
+|--|--|--|
+|Mariana Lozano|33|
+|Catalina alvarez|33|
+|Isabella Lozano|33|
+|total|100|
