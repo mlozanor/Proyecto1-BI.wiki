@@ -39,8 +39,8 @@ Chat GPT:
 * Horas Dedicadas: 15 Horas
 * Algoritmo Trabajado: KNN
 * Retos Enfrentados: La ejecucion del modelo tomaba demasiado tiempo, lo que no me permitia continuar con el desarrollo del proyecto
-* Formas de Solucionar Retos:
-* Chat GPT:
+* Formas de Solucionar Retos: Perfeccionar el codigo que se demoraba una alta cantidad de tiempo para no tener que hacer cambios y volverlo a ejecutar
+* Chat GPT: Comprension de errores de python, habian errores que no entendia lo que significaban y con ayuda de esta IA encontraba las fallas que no permitian que mi notebook se ejecutara
 
 ## Catalina Alvarez
 Rol:
