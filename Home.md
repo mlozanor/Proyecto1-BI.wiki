@@ -12,7 +12,7 @@ Welcome to the Proyecto1-BI wiki!
 
 - [Modelo A (Mariana Lozano)](https://github.com/mlozanor/Proyecto1-BI/blob/main/Etapa%201/Modelo%20a/Modelo%20A.ipynb)
 - [Modelo B (Catalina Alvarez)] ()
-- [Modelo C (Isabella Lozano)] (https://github.com/mlozanor/Proyecto1-BI/tree/main/Etapa%201/Modelo%20c)
+- [Modelo C (Isabella Lozano)](https://github.com/mlozanor/Proyecto1-BI/blob/main/Etapa%201/Modelo%20c/Modelo%20C.ipynb)
 
 ## Outputs de todos los modelos 
 - [Outputs modelos A, B y V](https://github.com/mlozanor/Proyecto1-BI/tree/main/Etapa%201/Outputs%20de%20los%20modelo)
