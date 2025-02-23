@@ -25,13 +25,13 @@ Welcome to the Proyecto1-BI wiki!
 
 # Trabajo en equipo
 ## Mariana Lozano
-* Rol:
-* Tarea Relizada:
-* Horas Dedicadas:
-* Algoritmo Trabajado:
-* Retos Enfrentados:
-* Formas de Solucionar Retos:
-* Chat GPT:
+* Rol: Líder de proyecto
+* Tarea Relizada: Preparacion de datos y modelo A
+* Horas Dedicadas: 24 horas
+* Algoritmo Trabajado: Modelo a (desision tree y random forest)
+* Retos Enfrentados: error de tipo de datos, procesamiento y conversion de estos
+* Formas de Solucionar Retos: Perfeccionar codigo y pedir ayuda a mis companeras para mejor retroalimentacion
+* Chat GPT: Utilizado para correcciones de codigo, y unas instrucciones del modelo que no lograba entender, ademas para correguir redaccion en el analisis de los modelos
 
 ## Isabella Lozano
 * Rol: Lider de datos
