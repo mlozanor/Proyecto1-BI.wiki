@@ -61,3 +61,5 @@ Distribucion de puntos
 |Catalina alvarez|33|
 |Isabella Lozano|33|
 |total|100|
+
+Video: https://youtu.be/S-MM9i8Dpb0
